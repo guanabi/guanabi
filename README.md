@@ -1,6 +1,6 @@
 # GNB Tecnología
 
-![GNB Tecnología](https://raw.githubusercontent.com/guanabi/gnb-tecnologia-recursos/main/gnb-collage.webp)
+![GNB Tecnología](https://raw.githubusercontent.com/guanabi/gnb-tecnologia-recursos/main/gnb-collage-5.webp)
 
 Ciberseguridad · OSINT · IA · Gaming
 
